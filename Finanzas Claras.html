@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Finanzas Claras — Guías de finanzas personales</title>
+<meta name="description" content="Guías claras y sin jerga sobre ahorro, presupuesto e inversión para particulares.">
+<!-- AdSense: cuando tu cuenta esté aprobada, pega aquí tu script de AdSense -->
+<style>
+:root{--bg:#f7f8f5;--card:#fff;--tx:#1b2a24;--mut:#5b6b64;--ac:#0f7b5f;--ac2:#e6f3ee;--bd:#dfe5e1;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101815;--card:#18231e;--tx:#e8efeb;--mut:#9fb0a8;--ac:#3fc79f;--ac2:#1d2f28;--bd:#2a3a33;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101815;--card:#18231e;--tx:#e8efeb;--mut:#9fb0a8;--ac:#3fc79f;--ac2:#1d2f28;--bd:#2a3a33;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.65 Georgia,'Times New Roman',serif}
+h1,h2,h3,nav,button,input,label,.tag{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+a{color:var(--ac)}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--bd);z-index:5}
+.w{max-width:860px;margin:0 auto;padding:0 20px}
+nav{display:flex;gap:18px;align-items:center;padding:14px 0;flex-wrap:wrap;font-size:15px}
+nav b{font-size:19px;margin-right:auto;color:var(--ac)}
+nav a{text-decoration:none;color:var(--mut)}
+nav a:hover{color:var(--ac)}
+.hero{padding:56px 0 36px}
+.hero h1{font-size:clamp(30px,6vw,46px);line-height:1.15;margin:0 0 14px}
+.hero p{color:var(--mut);max-width:620px;font-size:19px}
+section{padding:34px 0;border-top:1px solid var(--bd)}
+h2{font-size:26px;margin:0 0 18px}
+.grid{display:grid;gap:16px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:18px}
+.card h3{margin:6px 0 8px;font-size:18px;line-height:1.3}
+.card p{margin:0;color:var(--mut);font-size:15px}
+.card a{font:600 14px system-ui,sans-serif;display:inline-block;margin-top:10px}
+.tag{font-size:12px;font-weight:600;color:var(--ac);background:var(--ac2);padding:2px 9px;border-radius:99px}
+article{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:22px;margin-bottom:18px}
+article h3{font-size:22px;margin:0 0 4px}
+article h4{font-family:system-ui,sans-serif;margin:18px 0 4px}
+.meta{font:13px system-ui,sans-serif;color:var(--mut);margin-bottom:12px}
+.calc{display:grid;gap:12px;background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:20px}
+@media(min-width:700px){.calc{grid-template-columns:repeat(3,1fr)}}
+label{display:block;font-size:14px;color:var(--mut)}
+input{width:100%;padding:10px;font-size:16px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--tx);margin-top:4px}
+button{padding:11px 18px;border:0;border-radius:8px;background:var(--ac);color:var(--bg);font-weight:600;font-size:16px;cursor:pointer}
+#res{grid-column:1/-1;font:600 18px system-ui,sans-serif}
+.disc{background:var(--ac2);border-radius:10px;padding:14px 16px;font-size:14px;color:var(--mut)}
+footer{border-top:1px solid var(--bd);padding:26px 0 40px;font:14px system-ui,sans-serif;color:var(--mut)}
+</style>
+</head>
+<body>
+<header><div class="w"><nav>
+<b>💶 Finanzas Claras</b>
+<a href="#guias">Guías</a><a href="#calculadora">Calculadora</a><a href="#sobre">Sobre nosotros</a><a href="#contacto">Contacto</a><a href="#privacidad">Privacidad</a>
+</nav></div></header>
+
+<main class="w">
+<div class="hero">
+<h1>Finanzas personales sin jerga ni promesas milagrosas</h1>
+<p>Guías prácticas para ordenar tu dinero, ahorrar con método y entender los conceptos básicos de la inversión.</p>
+</div>
+
+<section id="guias">
+<h2>Guías para empezar</h2>
+<div class="grid">
+<div class="card"><span class="tag">Ahorro</span><h3>Cómo crear tu fondo de emergencia</h3><p>Cuánto necesitas y dónde guardarlo.</p><a href="#a1">Leer guía →</a></div>
+<div class="card"><span class="tag">Presupuesto</span><h3>La regla 50/30/20 explicada</h3><p>Un método simple para repartir tus ingresos.</p><a href="#a2">Leer guía →</a></div>
+<div class="card"><span class="tag">Inversión</span><h3>Qué es el interés compuesto</h3><p>Por qué el tiempo importa más que la cantidad.</p><a href="#a3">Leer guía →</a></div>
+</div>
+</section>
+
+<section>
+<article id="a1">
+<h3>Cómo crear tu fondo de emergencia</h3>
+<div class="meta">Ahorro · 4 min de lectura</div>
+<p>Un fondo de emergencia es dinero reservado para imprevistos reales: una avería, una factura médica o un periodo sin ingresos. No es para vacaciones ni para aprovechar ofertas.</p>
+<h4>¿Cuánto necesitas?</h4>
+<p>La recomendación habitual es cubrir entre tres y seis meses de gastos esenciales (vivienda, comida, suministros, transporte y deudas). Si tus ingresos son variables, apunta al extremo alto.</p>
+<h4>¿Dónde guardarlo?</h4>
+<p>Busca liquidez y seguridad antes que rentabilidad: una cuenta de ahorro o un depósito sin penalización por retirada. Evita productos cuyo valor pueda caer justo cuando lo necesites.</p>
+<h4>Cómo empezar</h4>
+<p>Fija una transferencia automática el día que cobras, aunque sea pequeña. Lo importante es la constancia: un primer objetivo de un mes de gastos ya te da margen de maniobra.</p>
+</article>
+
+<article id="a2">
+<h3>La regla 50/30/20 explicada</h3>
+<div class="meta">Presupuesto · 3 min de lectura</div>
+<p>Es un punto de partida para repartir tus ingresos netos: el 50 % para necesidades, el 30 % para deseos y el 20 % para ahorro y deuda.</p>
+<h4>Necesidades (50 %)</h4>
+<p>Alquiler o hipoteca, comida, suministros, transporte y seguros. Si superas este porcentaje, revisa primero el gasto más grande, que suele ser la vivienda.</p>
+<h4>Deseos (30 %)</h4>
+<p>Ocio, suscripciones, restaurantes y compras no esenciales. Es la categoría más fácil de ajustar cuando necesitas liberar dinero.</p>
+<h4>Ahorro y deuda (20 %)</h4>
+<p>Fondo de emergencia, inversión a largo plazo y pagos extra de deudas. No es una ley: en ciudades caras quizá sea 60/20/20, y está bien si lo decides con datos.</p>
+</article>
+
+<article id="a3">
+<h3>Qué es el interés compuesto</h3>
+<div class="meta">Inversión · 4 min de lectura</div>
+<p>El interés compuesto significa que los intereses que ganas también generan intereses. Con los años, el efecto se acelera de forma notable.</p>
+<h4>Un ejemplo sencillo</h4>
+<p>Si inviertes 1.000 € al 5 % anual, al cabo de un año tienes 1.050 €. El segundo año el 5 % se aplica sobre 1.050 €, no sobre 1.000 €, y así sucesivamente.</p>
+<h4>Lo que de verdad importa</h4>
+<p>Empezar pronto y aportar de forma regular pesa más que acertar con el momento. Eso sí: las rentabilidades reales varían cada año y las pérdidas son posibles, así que ningún porcentaje está garantizado.</p>
+</article>
+</section>
+
+<section id="calculadora">
+<h2>Calculadora de interés compuesto</h2>
+<div class="calc">
+<label>Capital inicial (€)<input id="c0" type="number" value="1000" min="0"></label>
+<label>Aportación mensual (€)<input id="c1" type="number" value="100" min="0"></label>
+<label>Rentabilidad anual (%)<input id="c2" type="number" value="5" min="0" step="0.1"></label>
+<label>Años<input id="c3" type="number" value="10" min="1" max="60"></label>
+<div><button id="go" type="button">Calcular</button></div>
+<div id="res" aria-live="polite"></div>
+</div>
+<p class="disc">Herramienta orientativa con una rentabilidad constante supuesta. No es una previsión ni una garantía de resultados.</p>
+</section>
+
+<section id="sobre">
+<h2>Sobre nosotros</h2>
+<p>Finanzas Claras es un proyecto editorial independiente que publica guías de finanzas personales para particulares. Nuestro objetivo es explicar conceptos con ejemplos sencillos y sin lenguaje técnico innecesario.</p>
+<p class="disc"><b>Aviso legal:</b> el contenido de este sitio es meramente informativo y educativo. No constituye asesoramiento financiero, fiscal ni legal personalizado. Consulta con un profesional cualificado antes de tomar decisiones de inversión.</p>
+</section>
+
+<section id="contacto">
+<h2>Contacto</h2>
+<p>¿Sugerencias, correcciones o consultas? Escríbenos a <a href="mailto:contacto@tudominio.com">contacto@tudominio.com</a>.</p>
+</section>
+
+<section id="privacidad">
+<h2>Política de privacidad</h2>
+<p>Este sitio no recoge datos personales de forma directa. Utilizamos servicios de terceros, como Google AdSense y herramientas de analítica, que pueden usar cookies para mostrar anuncios personalizados y medir el tráfico.</p>
+<p>Google, como proveedor externo, utiliza cookies para publicar anuncios en este sitio. Puedes desactivar la publicidad personalizada desde la configuración de anuncios de Google y gestionar las cookies desde tu navegador.</p>
+<p>Para ejercer tus derechos de acceso, rectificación o supresión, escríbenos a la dirección de contacto indicada arriba.</p>
+</section>
+</main>
+
+<footer><div class="w">© 2026 Finanzas Claras · Contenido informativo, no asesoramiento financiero.</div></footer>
+
+<script>
+document.getElementById('go').addEventListener('click',function(){
+  var p=+document.getElementById('c0').value||0,
+      m=+document.getElementById('c1').value||0,
+      r=(+document.getElementById('c2').value||0)/100/12,
+      n=Math.max(1,Math.min(60,+document.getElementById('c3').value||1))*12,
+      t=p,aport=p;
+  for(var i=0;i<n;i++){t=t*(1+r)+m;aport+=m}
+  var f=function(x){return x.toLocaleString('es-ES',{maximumFractionDigits:0})+' €'};
+  document.getElementById('res').textContent='Total estimado: '+f(t)+' (aportado: '+f(aport)+' · intereses: '+f(t-aport)+')';
+});
+document.getElementById('go').click();
+</script>
+</body>
+</html>
